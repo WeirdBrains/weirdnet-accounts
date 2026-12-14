@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- Moves to weirdnet-net 0.9 and weirdnet-service 0.2 (from weirdnet-net 0.8 and weirdnet-service 0.1). Their types in this crate's API are the new ones, so code that also depends on them needs those versions as well.
+
 ## [0.2.0] - 2026-11-25
 
 ### Added

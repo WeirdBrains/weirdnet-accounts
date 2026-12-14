@@ -4119,9 +4119,9 @@ dependencies = [
 
 [[package]]
 name = "weirdnet-net"
-version = "0.8.2"
+version = "0.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "75a48adc55905fdd8343424eaf56fcf74ddbd0933e447c940a7a982d4af4586f"
+checksum = "93b8f379eaf0d8a852bbf2e2f3caed3e05829787e23e55cda48e55d8fa9e8433"
 dependencies = [
  "base64",
  "blake3",
@@ -4148,9 +4148,9 @@ dependencies = [
 
 [[package]]
 name = "weirdnet-service"
-version = "0.1.0"
+version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5b09fccda800db6b73155aa424d19a4e5f80232ce489172b8f01ca917baa7be0"
+checksum = "110c229467bf0c18c1e97d43fd1af1833f8c88b6d341223ed45db066449acc5d"
 dependencies = [
  "async-trait",
  "cbor4ii",

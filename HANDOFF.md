@@ -2,6 +2,13 @@
 
 Running notes for [weirdnet-accounts](https://github.com/WeirdBrains/weirdnet-accounts), newest first.
 
+## 2026-12-14: weirdnet-net 0.9 (release 0.3.0)
+
+- What changed: weirdnet-net 0.8.2 → 0.9.0 and weirdnet-service 0.1.0 → 0.2.0 (optional, feature `net`); no code changes were needed. Commit: the one that adds this entry.
+- Checks run: `cargo fmt --check`, `cargo clippy --locked --all-targets --all-features -- -D warnings`, `cargo test --locked --all-features` and `cargo test --locked`, against the published weirdnet-net 0.9.0.
+- Not tested: live networks and devices.
+- What's left and next: release v0.3.0 with the release tool from this commit once CI is green, then update the version on the Weirdnet site.
+
 ## 2026-11-25: v0.2.0 release
 
 - What changed: releases the accounts model as 0.2.0 (minor bump: new API; the 0.1 primitives
