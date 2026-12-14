@@ -2,6 +2,13 @@
 
 Running notes for [weirdnet-accounts](https://github.com/WeirdBrains/weirdnet-accounts), newest first.
 
+## 2026-12-14: v0.3.0 released
+
+- What changed: released v0.3.0 with the release tool from [609d726](https://github.com/WeirdBrains/weirdnet-accounts/commit/609d72621b09b7c85085e0c63953690ec3bf0504): release commit [6c8d45f](https://github.com/WeirdBrains/weirdnet-accounts/commit/6c8d45fa784330392b7fa9f9e67bdcac0be64795), tag [v0.3.0](https://github.com/WeirdBrains/weirdnet-accounts/releases/tag/v0.3.0), on [crates.io](https://crates.io/crates/weirdnet-accounts/0.3.0) and [docs.rs](https://docs.rs/weirdnet-accounts/0.3.0).
+- Checks run: the release tool checks before the commit; CI on the release commit passed (CI run 49364910661).
+- Not tested: live networks and devices.
+- What's left and next: nothing for this release; the Weirdnet site lists v0.3.0.
+
 ## 2026-12-14: weirdnet-net 0.9 (release 0.3.0)
 
 - What changed: weirdnet-net 0.8.2 → 0.9.0 and weirdnet-service 0.1.0 → 0.2.0 (optional, feature `net`); no code changes were needed. Commit: the one that adds this entry.
